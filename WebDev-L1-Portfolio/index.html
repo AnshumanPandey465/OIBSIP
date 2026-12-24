@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Personal portfolio of Anshuman Pandey, a Computer Engineering student at Thakur College of Engineering and Technology, Mumbai, and aspiring Java Full Stack Developer." />
+  <title>Anshuman Pandey — Java Full Stack Developer Portfolio</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Navigation Bar -->
+  <header class="site-header" id="site-header">
+    <div class="container nav-container">
+      <a href="#home" class="brand" aria-label="Anshuman Pandey Home">
+        <span class="brand-monogram" aria-hidden="true">AP</span>
+        <span class="brand-name">Anshuman Pandey</span>
+      </a>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        id="nav-toggle"
+        aria-expanded="false"
+        aria-controls="primary-nav"
+        aria-label="Open navigation menu"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="site-nav" id="primary-nav" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="hero-greeting">Hello, I'm</p>
+          <h1 class="hero-title">Anshuman Pandey</h1>
+          <p class="hero-role">Computer Engineering Student <span class="role-divider" aria-hidden="true">|</span> Aspiring Java Full Stack Developer</p>
+          <p class="hero-intro">
+            Third-year Computer Engineering undergraduate at Thakur College of Engineering and Technology, Mumbai. I build structured, database-backed web applications with Java, Spring Boot, SQL, and modern frontend fundamentals.
+          </p>
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">View Projects</a>
+            <a href="#contact" class="btn btn-secondary">Contact Me</a>
+          </div>
+          <p class="hero-location">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+              <circle cx="12" cy="10" r="3" />
+            </svg>
+            Mumbai, Maharashtra, India
+          </p>
+        </div>
+
+        <div class="hero-media">
+          <figure class="avatar-card">
+            <div class="avatar-frame">
+              <img
+                src="assets/profile-avatar.jpg"
+                alt="Illustrated developer avatar placeholder for Anshuman Pandey"
+                width="640"
+                height="640"
+                class="avatar-image"
+              />
+            </div>
+            <figcaption class="avatar-caption">Profile photo placeholder · Replace with headshot</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Me Section -->
+    <section id="about" class="section about-section">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-kicker">About Me</p>
+          <h2 class="section-title">Building dependable software from backend to browser</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-prose">
+            <p>
+              I am a third-year Computer Engineering student at Thakur College of Engineering and Technology, Mumbai, with a strong interest in software development, backend architecture, and clean web interfaces.
+            </p>
+            <p>
+              I enjoy breaking down real-world problems into maintainable Java applications backed by relational databases, while continuously sharpening my foundation in Data Structures and Algorithms.
+            </p>
+            <p>
+              Currently, I am focused on growing as a Java Full Stack Developer by building practical academic and internship projects using Spring Boot, JDBC, MySQL, HTML5, CSS3, and Vanilla JavaScript.
+            </p>
+          </div>
+
+          <aside class="about-facts" aria-label="Education and background summary">
+            <div class="fact-item">
+              <span class="fact-label">Education</span>
+              <strong class="fact-value">B.E. in Computer Engineering</strong>
+              <span class="fact-detail">Thakur College of Engineering and Technology, Mumbai</span>
+            </div>
+            <div class="fact-item">
+              <span class="fact-label">Current Year</span>
+              <strong class="fact-value">Third Year Undergraduate</strong>
+              <span class="fact-detail">Focusing on core CS and full stack web engineering</span>
+            </div>
+            <div class="fact-item">
+              <span class="fact-label">Target Role</span>
+              <strong class="fact-value">Java Full Stack Developer</strong>
+              <span class="fact-detail">Backend APIs, SQL databases, and responsive UI</span>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Technical Skills Section -->
+    <section id="skills" class="section skills-section">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-kicker">Technical Skills</p>
+          <h2 class="section-title">Core tools and engineering fundamentals</h2>
+          <p class="section-subtitle">
+            Technologies I actively use across coursework, personal projects, and problem-solving practice.
+          </p>
+        </div>
+
+        <div class="skills-grid">
+          <div class="skill-card">
+            <div class="skill-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M18 8h1a4 4 0 0 1 0 8h-1" />
+                <path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z" />
+                <line x1="6" y1="1" x2="6" y2="4" />
+                <line x1="10" y1="1" x2="10" y2="4" />
+                <line x1="14" y1="1" x2="14" y2="4" />
+              </svg>
+            </div>
+            <h3>Java</h3>
+            <p class="skill-category">Language &amp; OOP</p>
+          </div>
+
+          <div class="skill-card">
+            <div class="skill-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="16 18 22 12 16 6" />
+                <polyline points="8 6 2 12 8 18" />
+              </svg>
+            </div>
+            <h3>HTML5</h3>
+            <p class="skill-category">Semantic Markup</p>
+          </div>
+
+          <div class="skill-card">
+            <div class="skill-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="3" width="18" height="18" rx="2" />
+                <path d="M3 9h18M9 21V9" />
+              </svg>
+            </div>
+            <h3>CSS3</h3>
+            <p class="skill-category">Flexbox &amp; Grid</p>
+          </div>
+
+          <div class="skill-card">
+            <div class="skill-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" />
+              </svg>
+            </div>
+            <h3>JavaScript</h3>
+            <p class="skill-category">DOM &amp; Logic</p>
+          </div>
+
+          <div class="skill-card">
+            <div class="skill-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <ellipse cx="12" cy="5" rx="9" ry="3" />
+                <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3" />
+                <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5" />
+              </svg>
+            </div>
+            <h3>SQL</h3>
+            <p class="skill-category">Queries &amp; Schema</p>
+          </div>
+
+          <div class="skill-card">
+            <div class="skill-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="4" width="20" height="6" rx="2" />
+                <rect x="2" y="14" width="20" height="6" rx="2" />
+                <line x1="6" y1="7" x2="6.01" y2="7" />
+                <line x1="6" y1="17" x2="6.01" y2="17" />
+              </svg>
+            </div>
+            <h3>MySQL</h3>
+            <p class="skill-category">Relational DBMS</p>
+          </div>
+
+          <div class="skill-card">
+            <div class="skill-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71" />
+                <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71" />
+              </svg>
+            </div>
+            <h3>JDBC</h3>
+            <p class="skill-category">DB Connectivity</p>
+          </div>
+
+          <div class="skill-card">
+            <div class="skill-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2L2 7l10 5 10-5-10-5z" />
+                <path d="M2 17l10 5 10-5" />
+                <path d="M2 12l10 5 10-5" />
+              </svg>
+            </div>
+            <h3>Spring Boot</h3>
+            <p class="skill-category">Backend Framework</p>
+          </div>
+
+          <div class="skill-card">
+            <div class="skill-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="9" />
+                <path d="M3.6 9h16.8M3.6 15h16.8" />
+                <path d="M12 3a15 15 0 0 1 0 18M12 3a15 15 0 0 0 0 18" />
+              </svg>
+            </div>
+            <h3>REST APIs</h3>
+            <p class="skill-category">HTTP &amp; JSON Services</p>
+          </div>
+
+          <div class="skill-card">
+            <div class="skill-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="5" r="2.5" />
+                <circle cx="6" cy="18" r="2.5" />
+                <circle cx="18" cy="18" r="2.5" />
+                <path d="M10.5 7L7.3 15.6M13.5 7l3.2 8.6" />
+              </svg>
+            </div>
+            <h3>Data Structures &amp; Algorithms</h3>
+            <p class="skill-category">Problem Solving</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section projects-section">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-kicker">Featured Projects</p>
+          <h2 class="section-title">Selected academic and software projects</h2>
+          <p class="section-subtitle">
+            Applications focused on structured Java backend logic, relational data modeling, and clear user workflows. Repository links are placeholders until published.
+          </p>
+        </div>
+
+        <div class="projects-grid">
+          <article class="project-card">
+            <div class="project-media">
+              <img
+                src="assets/project-voting.jpg"
+                alt="Conceptual illustration representing the Student Council Voting System with ballot box and verification shield"
+                width="1280"
+                height="720"
+                class="project-image"
+              />
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">Student Council Voting System</h3>
+              <p class="project-description">
+                A student election management system designed to support candidate nominations, secure voting and election result management.
+              </p>
+              <ul class="tech-list" aria-label="Technologies used in Student Council Voting System">
+                <li>Java</li>
+                <li>Spring Boot</li>
+                <li>MySQL</li>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+              </ul>
+              <div class="project-footer">
+                <a href="#contact" class="project-link" aria-label="GitHub repository placeholder for Student Council Voting System">
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33s1.71.11 2.5.33c1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z" />
+                  </svg>
+                  GitHub Link (Placeholder)
+                </a>
+                <span class="project-note">Add repo URL manually</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-media">
+              <img
+                src="assets/project-inventory.jpg"
+                alt="Conceptual illustration representing the Inventory Stock Management System with shelves and stock level bars"
+                width="1280"
+                height="720"
+                class="project-image"
+              />
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">Inventory Stock Management System</h3>
+              <p class="project-description">
+                A web-based inventory management application for managing products and stock records.
+              </p>
+              <ul class="tech-list" aria-label="Technologies used in Inventory Stock Management System">
+                <li>Java</li>
+                <li>Servlet</li>
+                <li>JSP</li>
+                <li>JDBC</li>
+                <li>MySQL</li>
+              </ul>
+              <div class="project-footer">
+                <a href="#contact" class="project-link" aria-label="GitHub repository placeholder for Inventory Stock Management System">
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33s1.71.11 2.5.33c1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z" />
+                  </svg>
+                  GitHub Link (Placeholder)
+                </a>
+                <span class="project-note">Add repo URL manually</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact-section">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-kicker">Contact</p>
+          <h2 class="section-title">Let's connect</h2>
+          <p class="section-subtitle">
+            Reach out regarding internships, Java development collaborations, or learning opportunities.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info">
+            <div class="info-item">
+              <span class="info-label">Name</span>
+              <span class="info-value">Anshuman Pandey</span>
+            </div>
+            <div class="info-item">
+              <span class="info-label">Email (Placeholder)</span>
+              <a href="mailto:anshuman.pandey@example.com" class="info-value info-link">anshuman.pandey@example.com</a>
+            </div>
+            <div class="info-item">
+              <span class="info-label">GitHub (Placeholder)</span>
+              <a href="#contact" class="info-value info-link">github.com/your-username</a>
+            </div>
+            <div class="info-item">
+              <span class="info-label">LinkedIn (Placeholder)</span>
+              <a href="#contact" class="info-value info-link">linkedin.com/in/your-profile</a>
+            </div>
+          </div>
+
+          <form class="contact-form" id="contact-form" novalidate>
+            <p class="demo-notice" role="note">
+              Frontend demonstration only: This form validates your input locally and does not actually send messages because no backend server is attached.
+            </p>
+
+            <div class="form-group">
+              <label for="contact-name">Name</label>
+              <input
+                type="text"
+                id="contact-name"
+                name="name"
+                placeholder="Your full name"
+                autocomplete="name"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="contact-email">Email</label>
+              <input
+                type="email"
+                id="contact-email"
+                name="email"
+                placeholder="you@example.com"
+                autocomplete="email"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="contact-message">Message</label>
+              <textarea
+                id="contact-message"
+                name="message"
+                rows="4"
+                placeholder="Write a brief message..."
+                required
+              ></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-full">Validate Demo Message</button>
+            <p class="form-status" id="form-status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-left">
+        <p class="footer-name">Anshuman Pandey</p>
+        <p class="footer-meta">&copy; 2026 Anshuman Pandey. Built for Oasis Infobyte (OIBSIP) Level 1 · Task 2.</p>
+      </div>
+      <div class="footer-socials" aria-label="Social media link placeholders">
+        <a href="#contact" class="social-link" aria-label="GitHub profile placeholder" title="GitHub placeholder">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33s1.71.11 2.5.33c1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z" />
+          </svg>
+        </a>
+        <a href="#contact" class="social-link" aria-label="LinkedIn profile placeholder" title="LinkedIn placeholder">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z" />
+          </svg>
+        </a>
+        <a href="mailto:anshuman.pandey@example.com" class="social-link" aria-label="Email placeholder" title="Email placeholder">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="2" y="4" width="20" height="16" rx="2" />
+            <path d="M22 7l-10 6L2 7" />
+          </svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

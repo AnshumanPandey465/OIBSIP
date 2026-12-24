@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="A clean, responsive temperature converter supporting Celsius, Fahrenheit, and Kelvin with real-time validation and absolute zero checks." />
+  <title>Temperature Converter — Celsius, Fahrenheit &amp; Kelvin</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="page-shell">
+    <section class="converter-card" aria-labelledby="app-title">
+      <!-- Header -->
+      <header class="card-header">
+        <div class="thermometer-badge" aria-hidden="true">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M14 14.76V3.5a2.5 2.5 0 0 0-5 0v11.26a4.5 4.5 0 1 0 5 0z" />
+            <circle cx="11.5" cy="17.5" r="1.5" fill="currentColor" />
+            <line x1="11.5" y1="10" x2="11.5" y2="16" />
+          </svg>
+        </div>
+        <div>
+          <h1 id="app-title" class="app-title">Temperature Converter</h1>
+          <p class="app-subtitle">Convert accurately between Celsius, Fahrenheit, and Kelvin.</p>
+        </div>
+      </header>
+
+      <!-- Converter Form -->
+      <form id="converter-form" class="converter-form" novalidate>
+        <div class="field-group">
+          <label for="temperature-input" class="field-label">Temperature Value</label>
+          <input
+            type="text"
+            inputmode="decimal"
+            id="temperature-input"
+            name="temperature"
+            class="text-input"
+            placeholder="e.g. 25, -40, or 98.6"
+            autocomplete="off"
+            aria-describedby="input-hint error-message"
+          />
+          <p id="input-hint" class="field-hint">Supports negative values and decimals above absolute zero.</p>
+        </div>
+
+        <div class="units-row">
+          <div class="field-group">
+            <label for="from-unit" class="field-label">From Unit</label>
+            <div class="select-wrapper">
+              <select id="from-unit" name="fromUnit" class="select-input">
+                <option value="C" selected>Celsius (°C)</option>
+                <option value="F">Fahrenheit (°F)</option>
+                <option value="K">Kelvin (K)</option>
+              </select>
+            </div>
+          </div>
+
+          <button
+            type="button"
+            id="swap-btn"
+            class="swap-btn"
+            aria-label="Swap input and output units"
+            title="Swap units"
+          >
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="17 1 21 5 17 9" />
+              <path d="M3 11V9a4 4 0 0 1 4-4h14" />
+              <polyline points="7 23 3 19 7 15" />
+              <path d="M21 13v2a4 4 0 0 1-4 4H3" />
+            </svg>
+          </button>
+
+          <div class="field-group">
+            <label for="to-unit" class="field-label">To Unit</label>
+            <div class="select-wrapper">
+              <select id="to-unit" name="toUnit" class="select-input">
+                <option value="C">Celsius (°C)</option>
+                <option value="F" selected>Fahrenheit (°F)</option>
+                <option value="K">Kelvin (K)</option>
+              </select>
+            </div>
+          </div>
+        </div>
+
+        <!-- Inline Error State -->
+        <div
+          id="error-message"
+          class="status-box error-box"
+          role="alert"
+          aria-live="assertive"
+          hidden
+        >
+          <svg class="status-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="10" />
+            <line x1="12" y1="8" x2="12" y2="12" />
+            <line x1="12" y1="16" x2="12.01" y2="16" />
+          </svg>
+          <span id="error-text"></span>
+        </div>
+
+        <!-- Action Buttons -->
+        <div class="actions-row">
+          <button type="submit" id="convert-btn" class="btn btn-primary">Convert</button>
+          <button type="button" id="reset-btn" class="btn btn-secondary">Reset</button>
+        </div>
+      </form>
+
+      <!-- Result Display -->
+      <section
+        id="result-panel"
+        class="result-panel is-empty"
+        aria-live="polite"
+        aria-label="Conversion result"
+      >
+        <p class="result-label" id="result-label">Converted Temperature</p>
+        <p class="result-value" id="result-value">—</p>
+        <p class="result-formula" id="result-formula">Enter a temperature above and click Convert.</p>
+      </section>
+
+      <!-- Quick Reference Footer -->
+      <footer class="reference-strip" aria-label="Temperature scale reference points">
+        <div class="ref-item">
+          <span class="ref-title">Absolute Zero</span>
+          <span class="ref-values">-273.15°C · -459.67°F · 0 K</span>
+        </div>
+        <div class="ref-item">
+          <span class="ref-title">Water Freezes</span>
+          <span class="ref-values">0°C · 32°F · 273.15 K</span>
+        </div>
+        <div class="ref-item">
+          <span class="ref-title">Water Boils</span>
+          <span class="ref-values">100°C · 212°F · 373.15 K</span>
+        </div>
+      </footer>
+    </section>
+
+    <p class="page-credit">Oasis Infobyte (OIBSIP) · Web Development Level 1 · Task 3 · Anshuman Pandey</p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

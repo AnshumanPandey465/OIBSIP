@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="FocusFlow is a calm digital productivity platform built to help students and professionals organize daily tasks, protect focus time, and finish meaningful work." />
+  <title>FocusFlow — Plan Calmly, Work With Focus</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Skip link for keyboard accessibility -->
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Sticky Navigation Bar (Pure CSS mobile toggle using checkbox) -->
+  <header class="site-header">
+    <div class="container nav-container">
+      <a href="#home" class="brand" aria-label="FocusFlow Home">
+        <svg class="brand-mark" width="32" height="32" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+          <rect width="32" height="32" rx="8" fill="#0F172A" />
+          <rect x="7" y="9" width="12" height="3.2" rx="1.6" fill="#FFFFFF" />
+          <rect x="7" y="15" width="18" height="3.2" rx="1.6" fill="#6366F1" />
+          <rect x="7" y="21" width="9" height="3.2" rx="1.6" fill="#A5B4FC" />
+          <circle cx="22.5" cy="10.6" r="2.1" fill="#6366F1" />
+        </svg>
+        <span class="brand-name">FocusFlow</span>
+      </a>
+
+      <!-- Hidden checkbox controls the mobile navigation drawer with CSS only -->
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation menu" />
+      <label for="nav-toggle" class="nav-toggle-label">
+        <span class="visually-hidden">Toggle navigation menu</span>
+        <span aria-hidden="true"></span>
+        <span aria-hidden="true"></span>
+        <span aria-hidden="true"></span>
+      </label>
+
+      <nav class="site-nav" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link">Home</a></li>
+          <li><a href="#features" class="nav-link">Features</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#testimonials" class="nav-link">Reviews</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+        <a href="#cta" class="btn btn-primary btn-sm nav-cta">Get Started</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <h1 class="hero-title">Organize your day. Protect your focus.</h1>
+          <p class="hero-subtitle">
+            FocusFlow brings daily task planning, calm time blocking, and distraction-free focus sessions together in one clear workspace designed for students and professionals.
+          </p>
+          <div class="hero-actions">
+            <a href="#cta" class="btn btn-primary">Start Free Today</a>
+            <a href="#features" class="btn btn-secondary">Explore Features</a>
+          </div>
+          <dl class="hero-highlights" aria-label="Platform highlights">
+            <div class="highlight-item">
+              <dt class="highlight-value">3 in 1</dt>
+              <dd class="highlight-label">Tasks, calendar, and focus timer</dd>
+            </div>
+            <div class="highlight-item">
+              <dt class="highlight-value">Zero clutter</dt>
+              <dd class="highlight-label">Built for deep, quiet work</dd>
+            </div>
+            <div class="highlight-item">
+              <dt class="highlight-value">Student-friendly</dt>
+              <dd class="highlight-label">Simple enough to start in minutes</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="hero-visual">
+          <div class="visual-frame">
+            <img
+              src="assets/focusflow-hero.jpg"
+              alt="Isometric illustration of the FocusFlow workspace showing organized task cards, timeline blocks, and a circular focus timer"
+              width="1200"
+              height="900"
+              class="hero-image"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Simple 3-Step Workflow Band -->
+    <section class="workflow-band" aria-labelledby="workflow-heading">
+      <div class="container">
+        <h2 id="workflow-heading" class="visually-hidden">How FocusFlow Works</h2>
+        <ol class="workflow-steps">
+          <li class="workflow-step">
+            <span class="step-index" aria-hidden="true">01</span>
+            <div>
+              <h3>Capture everything clearly</h3>
+              <p>Collect assignments, work deliverables, and quick reminders in one calm inbox.</p>
+            </div>
+          </li>
+          <li class="workflow-step">
+            <span class="step-index" aria-hidden="true">02</span>
+            <div>
+              <h3>Plan realistic time blocks</h3>
+              <p>Drag top priorities into open hours so your day reflects actual energy and time.</p>
+            </div>
+          </li>
+          <li class="workflow-step">
+            <span class="step-index" aria-hidden="true">03</span>
+            <div>
+              <h3>Finish with steady momentum</h3>
+              <p>Run gentle focus sessions and review daily wins without burnout or busywork.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="section features-section">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-kicker">Core Features</p>
+          <h2 class="section-title">Everything you need for calmer, sharper days</h2>
+          <p class="section-subtitle">
+            Thoughtfully crafted essentials that help you spend less time managing apps and more time completing meaningful work.
+          </p>
+        </div>
+
+        <div class="features-grid">
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="4" width="18" height="16" rx="2" />
+                <path d="M9 10l2 2 4-4" />
+                <path d="M8 16h8" />
+              </svg>
+            </div>
+            <h3>Smart Task Lists</h3>
+            <p>Group coursework, errands, and project milestones with priority levels, due dates, and clean subtasks that stay easy to scan.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="13" r="8" />
+                <path d="M12 9v4l2.5 2.5" />
+                <path d="M9 2h6" />
+              </svg>
+            </div>
+            <h3>Deep Focus Timer</h3>
+            <p>Use customizable Pomodoro or open-ended focus blocks paired with gentle break prompts to avoid mental fatigue.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="4" width="18" height="18" rx="2" />
+                <path d="M16 2v4M8 2v4M3 10h18" />
+                <path d="M8 14h4v3H8z" />
+              </svg>
+            </div>
+            <h3>Daily Time Blocking</h3>
+            <p>Turn overwhelming to-do lists into realistic schedules by assigning dedicated hours to high-impact tasks.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4 19h16" />
+                <path d="M7 15v-4M12 15V7M17 15v-6" />
+              </svg>
+            </div>
+            <h3>Progress Insights</h3>
+            <p>Spot when you concentrate best through calm weekly summaries of completed tasks and sustained focus streaks.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                <path d="M9 12l2 2 4-4" />
+              </svg>
+            </div>
+            <h3>Gentle Reminders</h3>
+            <p>Stay on top of upcoming deadlines with considerate notifications that nudge you forward without hijacking your attention.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7z" />
+                <circle cx="12" cy="12" r="3" />
+              </svg>
+            </div>
+            <h3>Distraction-Free Mode</h3>
+            <p>Hide completed boards and side panels with a single click so only your active task and timer remain in view.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section about-section">
+      <div class="container about-grid">
+        <div class="about-visual">
+          <div class="visual-frame about-frame">
+            <img
+              src="assets/focusflow-about.jpg"
+              alt="Clean illustrated study and planning desk with notebook, laptop edge, coffee cup, and neatly arranged notes"
+              width="1200"
+              height="900"
+              class="about-image"
+            />
+          </div>
+        </div>
+
+        <div class="about-content">
+          <p class="section-kicker">About FocusFlow</p>
+          <h2 class="section-title">Designed to reduce noise, not add to it</h2>
+          <p class="about-text">
+            Most productivity tools feel like second jobs—packed with complicated setups, endless toggles, and constant alerts. FocusFlow takes a quieter approach built specifically around how students preparing for exams and busy professionals actually move through a day.
+          </p>
+          <p class="about-text">
+            By pairing structured task planning with calm visual pacing, FocusFlow helps you decide what truly matters each morning, stay grounded through deep work, and log off with a clear head.
+          </p>
+
+          <ul class="about-pillars">
+            <li>
+              <svg class="pillar-check" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M20 6L9 17l-5-5" />
+              </svg>
+              <span><strong>Clarity first:</strong> Clean hierarchy that surfaces today's top priorities automatically.</span>
+            </li>
+            <li>
+              <svg class="pillar-check" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M20 6L9 17l-5-5" />
+              </svg>
+              <span><strong>Sustainable pacing:</strong> Built-in recovery breaks encourage consistency over cramming.</span>
+            </li>
+            <li>
+              <svg class="pillar-check" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M20 6L9 17l-5-5" />
+              </svg>
+              <span><strong>Flexible workflows:</strong> Adapts smoothly from semester study plans to team sprints.</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="section testimonials-section">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-kicker">Testimonials</p>
+          <h2 class="section-title">How FocusFlow fits into real routines</h2>
+          <p class="section-subtitle">
+            Illustrative sample testimonials from fictional users, created to demonstrate the FocusFlow landing page concept.
+          </p>
+        </div>
+
+        <div class="testimonials-grid">
+          <figure class="testimonial-card">
+            <blockquote class="testimonial-quote">
+              “Splitting my exam prep into two calm focus blocks each evening completely changed how confident I feel walking into lab submissions and finals.”
+            </blockquote>
+            <figcaption class="testimonial-author">
+              <span class="author-avatar" aria-hidden="true">PN</span>
+              <div>
+                <p class="author-name">Priya Nair</p>
+                <p class="author-role">Engineering Student (Sample Profile)</p>
+              </div>
+            </figcaption>
+          </figure>
+
+          <figure class="testimonial-card">
+            <blockquote class="testimonial-quote">
+              “FocusFlow feels noticeably quieter than the bulky project trackers I used before. I check my morning plan once, press start, and actually finish deep work.”
+            </blockquote>
+            <figcaption class="testimonial-author">
+              <span class="author-avatar" aria-hidden="true">DB</span>
+              <div>
+                <p class="author-name">Daniel Brooks</p>
+                <p class="author-role">Product Designer (Sample Profile)</p>
+              </div>
+            </figcaption>
+          </figure>
+
+          <figure class="testimonial-card">
+            <blockquote class="testimonial-quote">
+              “Having my weekly reading list, notes, and focus timer aligned on one simple screen saved me hours of jumping between tabs and sticky notes.”
+            </blockquote>
+            <figcaption class="testimonial-author">
+              <span class="author-avatar" aria-hidden="true">MZ</span>
+              <div>
+                <p class="author-name">Mei-Ling Zhou</p>
+                <p class="author-role">Graduate Researcher (Sample Profile)</p>
+              </div>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Call to Action Section -->
+    <section id="cta" class="section cta-section">
+      <div class="container">
+        <div class="cta-banner">
+          <div class="cta-copy">
+            <h2 class="cta-title">Make space for work that moves you forward</h2>
+            <p class="cta-subtitle">
+              Start building a calmer daily workflow with FocusFlow. No complicated setup required—just your next three priorities and a timer.
+            </p>
+          </div>
+          <div class="cta-actions">
+            <a href="#contact" class="btn btn-light">Request Early Access</a>
+            <a href="#features" class="btn btn-outline-light">Review Features</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer id="contact" class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#home" class="brand footer-brand-link" aria-label="FocusFlow Home">
+          <svg class="brand-mark" width="30" height="30" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+            <rect width="32" height="32" rx="8" fill="#1E293B" />
+            <rect x="7" y="9" width="12" height="3.2" rx="1.6" fill="#FFFFFF" />
+            <rect x="7" y="15" width="18" height="3.2" rx="1.6" fill="#6366F1" />
+            <rect x="7" y="21" width="9" height="3.2" rx="1.6" fill="#A5B4FC" />
+            <circle cx="22.5" cy="10.6" r="2.1" fill="#6366F1" />
+          </svg>
+          <span class="brand-name footer-brand-name">FocusFlow</span>
+        </a>
+        <p class="footer-tagline">
+          A fictional digital productivity platform concept built for students and professionals to plan calmly and stay focused.
+        </p>
+        <div class="social-links" aria-label="Social media link placeholders">
+          <a href="#contact" class="social-link" aria-label="FocusFlow on X (placeholder)" title="X placeholder">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
+            </svg>
+          </a>
+          <a href="#contact" class="social-link" aria-label="FocusFlow on LinkedIn (placeholder)" title="LinkedIn placeholder">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z" />
+            </svg>
+          </a>
+          <a href="#contact" class="social-link" aria-label="FocusFlow on GitHub (placeholder)" title="GitHub placeholder">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33s1.71.11 2.5.33c1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z" />
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h3>Product</h3>
+        <ul>
+          <li><a href="#features">Features</a></li>
+          <li><a href="#about">About FocusFlow</a></li>
+          <li><a href="#testimonials">Sample Reviews</a></li>
+          <li><a href="#cta">Early Access</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3>Resources</h3>
+        <ul>
+          <li><a href="#home">Getting Started</a></li>
+          <li><a href="#features">Focus Guide</a></li>
+          <li><a href="#about">Our Philosophy</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3>Contact (Placeholder)</h3>
+        <ul class="contact-list">
+          <li><a href="mailto:hello@focusflow.example">hello@focusflow.example</a></li>
+          <li>+91 00000 00000 (Placeholder)</li>
+          <li>Mumbai, Maharashtra, India</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p>&copy; 2026 FocusFlow. Fictional brand created by Anshuman Pandey.</p>
+        <p>Oasis Infobyte (OIBSIP) · Web Development Level 1 · Task 1</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
